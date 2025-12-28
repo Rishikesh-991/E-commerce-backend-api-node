@@ -8,7 +8,7 @@ import cloudinary from '../config/cloudinary.js';
 import { generateTokens } from '../helpers/generateTokens.js';
 import multer, { memoryStorage } from 'multer';
 // import populate from '../populate.js';
-
+// slove usse
 
 //! Get all users products 
 const allProducts = async (req, res) => {

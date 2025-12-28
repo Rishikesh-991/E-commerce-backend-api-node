@@ -9,7 +9,7 @@ import { badRequestError, notFoundError, unAuthenticatedError } from '../errors/
 import UnauthenticatedError from '../errors/unAuthenticatedError.js';
 
 
-// ! Register controller for potential users 
+// ! Register controller for potential  
 const registerUser = async (req, res) => {
 
     const { username, email, password } = req.body;
@@ -54,7 +54,7 @@ const loginUser = async (req, res) => {
 
 
 //! Verify email controller 
-
+// api
 const verifyEmail = async (req, res) => {
     let { verificationtoken, userID } = req.query;
     const decodedVerificationToken = decodeURIComponent(verificationtoken);
