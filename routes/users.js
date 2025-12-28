@@ -13,5 +13,5 @@ Router.route('/updatePwd')
 Router.route('/updateinfo')
     .patch(authMiddleware, updateUserInfo)
 Router.get('/:userID', authMiddleware, getSingleUser)
-
+// update
 export default Router;

@@ -9,6 +9,7 @@ const getAllUsers = async (req, res) => {
 
     res.status(StatusCodes.OK).json({message: 'sucess', users, count: users.length});
 }
+// update
 const getSingleUser = async(req, res) =>{
     const {userID} = req.params;
     const user = await User.findById({_id: userID}).select('-password');
