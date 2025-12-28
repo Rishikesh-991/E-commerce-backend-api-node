@@ -12,7 +12,7 @@ const getAllStoreProducts =  (req, res) => {
         res.status(500).json({message: 'An error has occured, please try again'})
     })  
 }
-
+// controller
 const queryProducts = async (req, res) => {
     const {group, inStock, name, numericFilters, sort, fields} = req.query;
     const queryObject = {};
