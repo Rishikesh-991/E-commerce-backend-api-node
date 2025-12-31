@@ -3,7 +3,7 @@ const descriptionDOM = document.getElementById('description');
 const amountDOM = document.getElementById('amount');
 const quantityDOM = document.getElementById('quantity');
 const formDom = document.getElementById('form')
-
+// fix payment
 formDom.addEventListener('submit', async (e) => {
     e.preventDefault()
     const name = nameDOM.value;
